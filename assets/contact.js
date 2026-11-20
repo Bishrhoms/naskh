@@ -21,7 +21,7 @@
     // visitor's own mail app instead.
     if (!data.access_key || data.access_key === 'WEB3FORMS_ACCESS_KEY') {
       const body = [data.message, '', data.name, data.email].filter((line) => line !== undefined).join('\n').trim();
-      location.href = `mailto:hello@bishr.me?subject=${encodeURIComponent(data.subject || '')}&body=${encodeURIComponent(body)}`;
+      location.href = `mailto:support@naskhapp.com?subject=${encodeURIComponent(data.subject || '')}&body=${encodeURIComponent(body)}`;
       return;
     }
 
