@@ -291,11 +291,10 @@ main.doc {
 .doc .meta { margin: 0 0 28px; color: var(--ink-2); font-size: 15px; }
 .doc .lede {
   margin: 0 0 32px;
-  padding: 18px 20px;
-  border-inline-start: 3px solid var(--saffron);
-  border-radius: 12px;
-  background: var(--surface);
-  box-shadow: 0 18px 40px -30px var(--shadow);
+  padding: 0 0 28px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 1.12em;
+  line-height: 1.8;
   font-weight: 500;
 }
 .doc h2 {
@@ -417,10 +416,10 @@ body .rv.in { animation: land 0.8s var(--ease) both; }
   padding: 14px 16px;
   border-radius: 12px;
   background: var(--surface);
-  border-inline-start: 3px solid var(--saffron);
+  border: 1px solid var(--rule);
 }
 .status[hidden] { display: none; }
-.status.error { border-inline-start-color: #C2453A; }
+.status.error { border-color: #C2453A; }
 
 @media (max-width: 480px) {
   body { font-size: 16px; }
